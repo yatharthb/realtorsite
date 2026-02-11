@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Listings - Best Options</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Real Estate</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="property-listings.html">Property Listings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sales.html">Past Sales</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="reviews.html">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact-us.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="container mt-5">
+        <h2 class="text-center mb-2">Property Listings</h2>
+        <p class="text-center text-muted mb-4">Browse available properties and discover our top recommended options</p>
+
+        <!-- Filters -->
+        <div class="row mb-4">
+            <div class="col-md-3">
+                <label for="filter-type">Property Type</label>
+                <select id="filter-type" class="form-control">
+                    <option value="all">All Types</option>
+                    <option value="house">House</option>
+                    <option value="condo">Condo</option>
+                    <option value="townhouse">Townhouse</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label for="filter-price">Max Price</label>
+                <select id="filter-price" class="form-control">
+                    <option value="0">Any Price</option>
+                    <option value="400000">Under $400,000</option>
+                    <option value="600000">Under $600,000</option>
+                    <option value="800000">Under $800,000</option>
+                    <option value="1000000">Under $1,000,000</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label for="filter-beds">Min Bedrooms</label>
+                <select id="filter-beds" class="form-control">
+                    <option value="0">Any</option>
+                    <option value="1">1+</option>
+                    <option value="2">2+</option>
+                    <option value="3">3+</option>
+                    <option value="4">4+</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label for="filter-sort">Sort By</label>
+                <select id="filter-sort" class="form-control">
+                    <option value="recommended">Best Recommended</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="newest">Newest First</option>
+                    <option value="sqft">Largest First</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Recommend Best Options Button -->
+        <div class="text-center mb-4">
+            <button id="btn-recommend" class="btn btn-primary btn-lg">
+                <i class="fas fa-star mr-2"></i>Recommend Best Options
+            </button>
+            <button id="btn-show-all" class="btn btn-outline-secondary btn-lg ml-2" style="display:none;">
+                <i class="fas fa-th mr-2"></i>Show All
+            </button>
+        </div>
+    </section>
+
+    <!-- Recommended Banner (hidden by default) -->
+    <section class="container" id="recommended-banner" style="display:none;">
+        <div class="alert alert-info text-center animate__animated animate__fadeIn">
+            <i class="fas fa-award mr-2"></i>
+            <strong>Showing Top Recommended Properties</strong> — Based on value, location, condition, and features.
+        </div>
+    </section>
+
+    <!-- Property Listings -->
+    <section class="container mb-5">
+        <div class="row" id="property-listings">
+            <!-- Property cards generated via JavaScript -->
+        </div>
+        <div id="no-results" class="text-center py-5" style="display:none;">
+            <i class="fas fa-search fa-3x text-muted mb-3"></i>
+            <h4 class="text-muted">No properties match your filters</h4>
+            <p class="text-muted">Try adjusting your search criteria</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-light py-3 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2023 Real Estate Website. All Rights Reserved.</p>
+            <div>
+                <a href="#" class="text-dark mx-2"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-dark mx-2"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-dark mx-2"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-dark mx-2"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery and Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/listings.js"></script>
+</body>
+
+</html>

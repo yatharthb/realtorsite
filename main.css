@@ -22,3 +22,99 @@
 .carousel {
     margin-top: -56px; /* Adjust this value based on your navbar height */
 }
+
+/* Property Listings */
+.listing-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.listing-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+.recommended-card {
+    border: 2px solid #007bff;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.15);
+}
+.card-img-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+.card-img-wrapper img {
+    height: 220px;
+    object-fit: cover;
+}
+.badge-recommended {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #007bff;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.listing-type-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    text-transform: capitalize;
+}
+.listing-price {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #28a745;
+    margin-bottom: 0.25rem;
+}
+.listing-details {
+    display: flex;
+    gap: 12px;
+    font-size: 0.9rem;
+    color: #555;
+}
+.listing-details i {
+    color: #007bff;
+    margin-right: 3px;
+}
+.listing-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.feature-tag {
+    background: #f0f4f8;
+    color: #333;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+}
+.score-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #fff;
+    flex-shrink: 0;
+}
+.score-high {
+    background: #28a745;
+}
+.score-medium {
+    background: #ffc107;
+    color: #333;
+}
+.score-low {
+    background: #dc3545;
+}
